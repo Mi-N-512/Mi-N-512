@@ -7,35 +7,35 @@
 
 | Language | Source lines | Share |
 | :--- | ---: | ---: |
-| C# | 19,191 | 30.0% |
-| Kotlin | 16,665 | 26.1% |
-| Java | 12,984 | 20.3% |
-| JavaScript | 5,715 | 8.9% |
-| Razor | 5,067 | 7.9% |
-| Bourne Shell | 1,491 | 2.3% |
-| CSS | 1,093 | 1.7% |
+| C# | 21,301 | 31.2% |
+| Kotlin | 16,665 | 24.4% |
+| Java | 12,984 | 19.0% |
+| JavaScript | 7,866 | 11.5% |
+| Razor | 5,067 | 7.4% |
+| Bourne Shell | 1,491 | 2.2% |
+| CSS | 1,138 | 1.7% |
 | DOS Batch | 797 | 1.2% |
 | TeX | 220 | 0.3% |
 | XAML | 204 | 0.3% |
 | Ruby | 115 | 0.2% |
-| Fortran 77 | 96 | 0.2% |
+| Fortran 77 | 96 | 0.1% |
 | Prolog | 89 | 0.1% |
 | Python | 72 | 0.1% |
+| HTML | 70 | 0.1% |
 | awk | 53 | 0.1% |
-| HTML | 50 | 0.1% |
+| JSX | 28 | 0.0% |
 | SQL | 28 | 0.0% |
 | Racket | 16 | 0.0% |
-| JSX | 14 | 0.0% |
 | PowerShell | 13 | 0.0% |
 
-Source lines exclude blank lines and comments. Counts describe repository contents, not individual authorship. Generated and dependency directories are excluded. Includes accessible private repositories in aggregate. 1 oversized repositories excluded from line counts (100 MiB archive / 500 MiB expanded limit).
+Source lines exclude blank lines and comments. Counts describe repository contents, not individual authorship. Generated and dependency directories are excluded. Includes accessible private repositories in aggregate. 2 oversized repositories excluded from line counts (100 MiB archive / 500 MiB expanded limit).
 
 </details>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/projects.svg"><img alt="Latest work. Partial clearance. The three most recently pushed projects." src="assets/projects.svg"></picture>
-<a href="https://github.com/Mi-N-512/snapplication-launcher"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-1.svg"><img alt="snapplication-launcher: Android home screen that keeps the book or video you were last using one tap away. Read, Watch and Universal modes, e-paper friendly, free and open source." src="assets/project-1.svg"></picture></a>
-<a href="https://github.com/Mi-N-512/Budget-Buddy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-2.svg"><img alt="Budget-Buddy: Offline Android budgeting app with Budster the Budgeter. Budgets, charts, themes and on-device receipt OCR; no account, no internet, no ads." src="assets/project-2.svg"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-3.svg"><img alt="Private project. Name withheld." src="assets/project-3.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-1.svg"><img alt="Private project. Name withheld." src="assets/project-1.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-2.svg"><img alt="Private project. Name withheld." src="assets/project-2.svg"></picture>
+<a href="https://github.com/Mi-N-512/Android-Donation-Portal"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-3.svg"><img alt="Android-Donation-Portal: Prototype a Firebase-authenticated Android donation portal" src="assets/project-3.svg"></picture></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity.svg"><img alt="My coding activity: contributions per day over the past 28 days" src="assets/activity.svg"></picture>
 
 <details>
@@ -43,7 +43,6 @@ Source lines exclude blank lines and comments. Counts describe repository conten
 
 | Date (UTC) | Contributions |
 | :--- | ---: |
-| 2026-11-26 | 0 |
 | 2026-11-27 | 0 |
 | 2026-11-28 | 0 |
 | 2026-11-29 | 0 |
@@ -71,9 +70,10 @@ Source lines exclude blank lines and comments. Counts describe repository conten
 | 2026-12-21 | 0 |
 | 2026-12-22 | 0 |
 | 2026-12-23 | 0 |
+| 2026-12-24 | 12 |
 
 Daily totals from GitHub's contribution calendar: commits, issues, pull requests, reviews and new repositories. Includes private contributions as daily totals only; no names or messages are published.
 
 </details>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg"><img alt="Last updated 2026-12-23 11:29 UTC" src="assets/footer.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg"><img alt="Last updated 2026-12-24 11:30 UTC" src="assets/footer.svg"></picture>
