@@ -7,24 +7,24 @@
 
 | Language | Source lines | Share |
 | :--- | ---: | ---: |
-| C# | 21,301 | 31.2% |
-| Kotlin | 16,665 | 24.4% |
-| Java | 12,984 | 19.0% |
-| JavaScript | 7,866 | 11.5% |
-| Razor | 5,067 | 7.4% |
-| Bourne Shell | 1,491 | 2.2% |
-| CSS | 1,138 | 1.7% |
-| DOS Batch | 797 | 1.2% |
+| C# | 25,331 | 31.6% |
+| Kotlin | 16,838 | 21.0% |
+| Java | 16,631 | 20.7% |
+| JavaScript | 8,784 | 10.9% |
+| Razor | 7,661 | 9.5% |
+| Bourne Shell | 1,617 | 2.0% |
+| CSS | 1,529 | 1.9% |
+| DOS Batch | 863 | 1.1% |
 | TeX | 220 | 0.3% |
 | XAML | 204 | 0.3% |
-| Ruby | 115 | 0.2% |
+| Ruby | 115 | 0.1% |
 | Fortran 77 | 96 | 0.1% |
 | Prolog | 89 | 0.1% |
 | Python | 72 | 0.1% |
 | HTML | 70 | 0.1% |
+| SQL | 56 | 0.1% |
 | awk | 53 | 0.1% |
 | JSX | 28 | 0.0% |
-| SQL | 28 | 0.0% |
 | Racket | 16 | 0.0% |
 | PowerShell | 13 | 0.0% |
 
@@ -33,9 +33,9 @@ Source lines exclude blank lines and comments. Counts describe repository conten
 </details>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/projects.svg"><img alt="Latest work. Partial clearance. The three most recently pushed projects." src="assets/projects.svg"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-1.svg"><img alt="Private project. Name withheld." src="assets/project-1.svg"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-2.svg"><img alt="Private project. Name withheld." src="assets/project-2.svg"></picture>
-<a href="https://github.com/Mi-N-512/Android-Donation-Portal"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-3.svg"><img alt="Android-Donation-Portal: Prototype a Firebase-authenticated Android donation portal" src="assets/project-3.svg"></picture></a>
+<a href="https://github.com/Mi-N-512/Desktop-Receipt-Calculator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-1.svg"><img alt="Desktop-Receipt-Calculator: Collects two item descriptions and prices and prints receipt totals." src="assets/project-1.svg"></picture></a>
+<a href="https://github.com/Mi-N-512/Desktop-String-Comparison-Demo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-2.svg"><img alt="Desktop-String-Comparison-Demo: Demonstrates concatenation, arithmetic, case conversion and alphabetic comparison of entered words." src="assets/project-2.svg"></picture></a>
+<a href="https://github.com/Mi-N-512/CLI-Greeting-Demo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-3.svg"><img alt="CLI-Greeting-Demo: Prints a short introductory greeting." src="assets/project-3.svg"></picture></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity.svg"><img alt="My coding activity: contributions per day over the past 28 days" src="assets/activity.svg"></picture>
 
 <details>
@@ -43,7 +43,6 @@ Source lines exclude blank lines and comments. Counts describe repository conten
 
 | Date (UTC) | Contributions |
 | :--- | ---: |
-| 2026-11-27 | 0 |
 | 2026-11-28 | 0 |
 | 2026-11-29 | 0 |
 | 2026-11-30 | 0 |
@@ -70,10 +69,11 @@ Source lines exclude blank lines and comments. Counts describe repository conten
 | 2026-12-21 | 0 |
 | 2026-12-22 | 0 |
 | 2026-12-23 | 0 |
-| 2026-12-24 | 12 |
+| 2026-12-24 | 161 |
+| 2026-12-25 | 0 |
 
 Daily totals from GitHub's contribution calendar: commits, issues, pull requests, reviews and new repositories. Includes private contributions as daily totals only; no names or messages are published.
 
 </details>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg"><img alt="Last updated 2026-12-24 11:30 UTC" src="assets/footer.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg"><img alt="Last updated 2026-12-25 11:32 UTC" src="assets/footer.svg"></picture>
