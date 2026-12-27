@@ -33,9 +33,9 @@ Source lines exclude blank lines and comments. Counts describe repository conten
 </details>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/projects.svg"><img alt="Latest work. Partial clearance. The three most recently pushed projects." src="assets/projects.svg"></picture>
-<a href="https://github.com/Mi-N-512/Desktop-Receipt-Calculator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-1.svg"><img alt="Desktop-Receipt-Calculator: Collects two item descriptions and prices and prints receipt totals." src="assets/project-1.svg"></picture></a>
-<a href="https://github.com/Mi-N-512/Desktop-String-Comparison-Demo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-2.svg"><img alt="Desktop-String-Comparison-Demo: Demonstrates concatenation, arithmetic, case conversion and alphabetic comparison of entered words." src="assets/project-2.svg"></picture></a>
-<a href="https://github.com/Mi-N-512/CLI-Greeting-Demo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-3.svg"><img alt="CLI-Greeting-Demo: Prints a short introductory greeting." src="assets/project-3.svg"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-1.svg"><img alt="Private project. Name withheld." src="assets/project-1.svg"></picture>
+<a href="https://github.com/Mi-N-512/Desktop-Receipt-Calculator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-2.svg"><img alt="Desktop-Receipt-Calculator: Collects two item descriptions and prices and prints receipt totals." src="assets/project-2.svg"></picture></a>
+<a href="https://github.com/Mi-N-512/Desktop-String-Comparison-Demo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-3.svg"><img alt="Desktop-String-Comparison-Demo: Demonstrates concatenation, arithmetic, case conversion and alphabetic comparison of entered words." src="assets/project-3.svg"></picture></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity.svg"><img alt="My coding activity: contributions per day over the past 28 days" src="assets/activity.svg"></picture>
 
 <details>
@@ -43,7 +43,6 @@ Source lines exclude blank lines and comments. Counts describe repository conten
 
 | Date (UTC) | Contributions |
 | :--- | ---: |
-| 2026-11-29 | 0 |
 | 2026-11-30 | 0 |
 | 2026-12-01 | 0 |
 | 2026-12-02 | 0 |
@@ -71,9 +70,10 @@ Source lines exclude blank lines and comments. Counts describe repository conten
 | 2026-12-24 | 161 |
 | 2026-12-25 | 0 |
 | 2026-12-26 | 0 |
+| 2026-12-27 | 1 |
 
 Daily totals from GitHub's contribution calendar: commits, issues, pull requests, reviews and new repositories. Includes private contributions as daily totals only; no names or messages are published.
 
 </details>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg"><img alt="Last updated 2026-12-26 10:59 UTC" src="assets/footer.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg"><img alt="Last updated 2026-12-27 11:10 UTC" src="assets/footer.svg"></picture>
